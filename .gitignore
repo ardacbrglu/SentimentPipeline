@@ -1,0 +1,26 @@
+# .gitignore
+
+# Environment
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data (buyuk dosyalar, repo'ya eklenmemeli)
+data/raw/
+data/filtered/
+data/scored/
+data/daily/
+
+# Map dosyalari EKLE — bu korelasyon analizi icin lazim
+# data/map/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

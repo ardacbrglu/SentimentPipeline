@@ -1,0 +1,11 @@
+# requirements.txt
+torch
+transformers
+pandas
+numpy
+yfinance
+feedparser
+newsapi-python
+finnhub-python
+python-dotenv
+tqdm
